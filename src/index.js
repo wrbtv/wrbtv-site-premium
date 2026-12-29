@@ -21,7 +21,7 @@ const MOBILE_PREMIUM_CSS = `.mobile-menu-toggle { display:none !important; }\n@m
   body { min-height:100vh; padding-top:76px !important; position:relative; isolation:isolate; background:transparent !important; overflow-x:clip !important; }
   body::before {
     content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
-    background-image:linear-gradient(180deg,rgba(2,7,19,.98) 0px,rgba(2,7,19,.98) 38px,rgba(2,7,19,.76) 60px,rgba(2,7,19,.48) 90px,rgba(2,7,19,.24) 142px,rgba(2,7,19,.20) 36%,rgba(2,7,19,.28) 72%,rgba(2,7,19,.42) 100%),url("/assets/home-reference.png");
+    background-image:linear-gradient(180deg,rgba(2,7,19,.98) 0px,rgba(2,7,19,.98) 38px,rgba(2,7,19,.76) 60px,rgba(2,7,19,.48) 90px,rgba(2,7,19,.24) 142px,rgba(2,7,19,.20) 36%,rgba(2,7,19,.28) 72%,rgba(2,7,19,.42) 100%),url("/assets/home-reference.png?v=20261229-premium-banner-v1");
     background-size:cover,auto 100vh; background-position:center,66% center; background-repeat:no-repeat,no-repeat; background-attachment:fixed,fixed; background-color:#030713;
   }
   .hero { display:block !important; width:100% !important; height:auto !important; overflow:visible !important; line-height:normal !important; background:transparent !important; }
@@ -228,6 +228,9 @@ function enhanceHtml(html, asset, requestUrl) {
       html = html.replace(/<img\b/i, '<!-- wrbtv-header-logo-original-v1 -->\n<img');
     }
   }
+  if (asset === "index.html") {
+    html = html.replace(/\/assets\/home-reference\.png(?:\?[^"' )]*)?/gi, "/assets/home-reference.png?v=20261229-premium-banner-v1");
+  }
   const canonical = isReseller
     ? "https://wrbtv.com.br/revendedor.html"
     : "https://wrbtv.com.br/";
@@ -362,6 +365,7 @@ function enhanceHtml(html, asset, requestUrl) {
 }
 
 function contentType(name) {
+  if (name === "home-reference.png") return "image/webp";
   if (name.endsWith(".html")) return "text/html; charset=utf-8";
   if (name.endsWith(".png")) return "image/png";
   if (name.endsWith(".jpg") || name.endsWith(".jpeg")) return "image/jpeg";
@@ -401,7 +405,9 @@ export default {
       const upstreamAsset = isSocialPreview ? "home-reference.png" : asset;
       const upstreamUrl = asset === "wrbtv-logo-original.webp"
         ? "https://raw.githubusercontent.com/wrbtv/wrbtv-site-premium/main/assets/wrbtv-logo-original.webp?v=20261229-exact-owner-v4"
-        : RELEASE_BASE + encodeURIComponent(upstreamAsset);
+        : (!isSocialPreview && asset === "home-reference.png")
+          ? "https://raw.githubusercontent.com/wrbtv/wrbtv-site-premium/main/assets/wrbtv-banner-premium.webp.b64?v=20261229-premium-banner-v1"
+          : RELEASE_BASE + encodeURIComponent(upstreamAsset);
       const upstream = await fetch(upstreamUrl, {
         method: request.method,
         redirect: "follow",
@@ -432,6 +438,15 @@ export default {
       }
 
       let responseBody = request.method === "HEAD" ? null : upstream.body;
+      if (request.method === "GET" && asset === "home-reference.png" && !isSocialPreview) {
+        const encodedBanner = (await upstream.text()).trim();
+        const binaryBanner = atob(encodedBanner);
+        const bannerBytes = new Uint8Array(binaryBanner.length);
+        for (let i = 0; i < binaryBanner.length; i++) {
+          bannerBytes[i] = binaryBanner.charCodeAt(i);
+        }
+        responseBody = bannerBytes;
+      }
       if (request.method === "GET" && asset.endsWith(".html")) {
         responseBody = enhanceHtml(await upstream.text(), asset, url.toString());
       }
