@@ -1,5 +1,4 @@
 const RELEASE_BASE = "https://github.com/wrbtv/wrbtv-site-premium/releases/download/wrbtv-site-premium/";
-const WRBTV_CHRISTMAS_LOGO_WEBP_B64 = "UklGRuIZAABXRUJQVlA4WAoAAAAQAAAAbQAAVwAAQUxQSD0KAAABoLjtkyFJXlJkVs3aONu2bdu2bdu2rTXPtm17bW93ZUZkxfNMZUZm90xEOLRtpYqumr1UoAvaNF8AbZ5UnnkD9Fx1u8MuvGvA6CfPWxcgg3aaVKVPr60uHfrFmBoHqT56BcjbJzRAl4MGT2QvEVqLiNbx1O3aUVZahcig5eTfmRmNRSIXJsPFNu3mYgYCHXJY50tma8lFky3nrtlOsoIuqy0UliNrbFDUTrjB8r+LgG4XBDnibzv9rkwrncOF7GzElvLFz7pq1Q6ubsiMjq+BDgCXs9wPye2oNQ9oB6dyeIhrZGhmT1jpJr8QOUrdPbbtcwYDSkNY1ja7ahZj/P4Ic5BmL65020aQvAMcy9ZROfU/rgagCKKDWX4BdBue8SXu8w1jWf+FDcXMmDSm4e3a6pSupO2321Ujv/5nBjlHhgQno8Qz5FUfZ7qtgnDvQ0ZPZi9VSpSSQiQ6eFQE5B3bosoAlrllLDObooqMic+LSGhLwpHh4c2HVrDIPXOYjUGqUmP9UKQidPOWAN3ss+qsSVwWWPlzJBNRGk3kYQwfDXmTyxrvMRfo6xaD1zjaTWwYUz7UVKgMjpzn74k+HYoQaEwps0FgEWf59WYeKA03sTPys4q0l8gjKic08fAJqGaWJ9hglIL+cCLidPXlCfBu8zZKq+e4CKmWEKNiNUUjpn9geGjTulI5PMZFYD7hSvDMIqAEuAAFX9O0W3K4jIuQ4kRywzhPUhw/yJb3atYmgz3ZVEQPIfq5JE5DE0KFct7STYrQWi09nTB6rwAMPDmWYi7pxefPALIm1a+ycTHtnJMKSTsYP0ESkSY+sAXoppT92PPvBCDGbidElC9FHrljphOakJXu+pezMTLKwEAAn7oVQjMLObB3gXxm4zmHU1vrAJiOYEeWLSCr2LXFYpVGs1Jd/i6tsI9iZ8EpD/5O5LFKY7lQ0oJvgLzR+lA2RBEE9hVh/eIhclMsLpiy4UWYhjdKDwIXMASip5J4QPGN2JiaMiNoWLbuJFUwpL+sj+8DUVd33jbcCKvnNxrc5HAmF04GypBMSUmBRSJQEGwNXxI/rbIs01pn2t+8xMangbDnXOxhebQQomZCYsbWjQdL6zS2UdB9PAfBMuS7gMALgzMhov6G7v/JbPwFWJ3vjRYFizw7csToF195biXQkMFGJbkQ1ZFrUpKsYPnN9edwYYwpkN/pqVWUjkvV2UtfKAW5Os0ziOBTMsroCkKwsUwfLGvdNv3fUwQH9EhoncPFVLPWGloDdAaPBnCtiJbWVLWTi89XjEwXvAsseM6I99+4eT1oLVleJQmqemUqneEboUV3+JVRAFJjxwku6Xdr+Hxx0a0TpppdPcWQ/+qk4QS28tKxAX7E+kCUPBzLr86/6JKLL7zgks1Aa9joogsvuvTYTtKNvSczeqbfWi040QkRWbpPZnyISJLhiIP0q85ga+uJIL0cZDDYW2kZfhQe5kKMr0G3kSgsu5tkR0QnxRpbVKlua8uq7n9yrZjvHoFMunAkm4pn/M9uVqK180okyaFXCi0+jyWEyfBRcAcXhDRtIdDS4YIzS/RMM8dTIIAT1JH5KEjj0SQM4oJlRI80fP9yBpEMnwaZ7Oovs/+iyxjEkQiSb6iAAqRJIXR+LP/8gm1r+TjLFIidHs+FX4UrOfFhRKwnrb6I4h0FT9PFIjVatzFkIG+WrjvBMEKklaIYSksFCiO90CRchQn9Vt5kg/BZdem1ieT32QiTWgSeHwuqIVJYUJ4g0KKveTAh1B8PrYU0pb/SEbRkp1eNUahdfKkYmC8uixTtBKEq8NRVxrH/RCyfGqu1BlhkfhBNRP8JyR0VJ2YFcVUtwPCn8IrPd8ufV3yM/HTbbdPFP2V/EZkUpWSlnVx5bA0merGmgu9Sl3HhiWf37r+8uJPDugc9P2HGTC8oBW0kxw4RjyhRf4yJYfiIfHOmCuX8nyY+fdYqoLIgpKx+9RyHJMzdTkDMkuLskCBVdCZyc/sB/MfomYlLrF17ZfCzbMuWV4ydjwmvhFLTmBIJ5k7S2fKvB+239/el9d3H0nyefs5ufn3sl3OriSMlRyQIokUDE6wnV6A7UcnMLBKrmDf5nC4KlFr6mu+dFCikUCTfLD4p/1ZZLGEgmdPG2DCsBSuyB1eoBlz5/xqK2pNrXiKKbBIkFpUgpOmDN1calN72b2NDSkqWaXQUSkBjViCH9t9LtlCthy3XPzvD2WB+bAbIlymG1rMNGgQtf/lA91ZAS8ezXxnD9ahrpT2N8J44yD9K2YRGwXLW8++t1rsCqIXXffldroUTWCOIy5WgXOIFwpIm/XjDCl1B+Z32zI6782emUBmB8XLkkhALPqF8cUoKAiPPmfv1NhuDv3z2e+q2w3dFSOqksRKXk7J0ocJy/PSVwMkvHbxOB5BeDBS0wI5/VxaS7kzqI4n6gm9HFJPDBLq/twcAHZnET2KWA4W4dEh+r4l2EFkrRcyEPGY1nUXK6kQYSiXshWRO5Wpg6AYgGK3gD7Vc53APFxSArbcucgEBkq+nTQXCYTUDGDSh3S2vLR8o+KgMXzqK35g5SrYGAqV47JlFOMvMlpHC37UPglzGZ+zDlENXPu/1MQ4Tfv0kiUsJrk4Jnj3m7ZfPupwDeQzvIyOHAaXxUPDV0PuunwmjdJTCfULoiSHg/z9PLQc9ZodKm2Xkgwx24QJbYalYRL9UMiYwkiK6JM4x4vO2POPkNbJ7uWaRbI0fjS724CZmssh81DLPfmWQKKpY3NGTpqLIQgbn/XUgdHuTvfRByjv/yX8x8/d7wGJ3zgsHbGBSSdU4AvfHwJ2h41nfzZ714wUdEt75FXTecOf1cuhy7VcFJqwiEyJI+kRL6LyC9s/LV1QAatGFq3aJH9ABcr3dz4XDEkl4GZEvNjRluzD0W2TLln96aXPIMk8jlfj9JtNKZVcN57nlDDYFWrIJzy1snFZ75YsvHuTfeAx/++nuqyoFSqtGf8t76q5P3v/s9X/uHTAD2Xt/MEkruxSPsxYRefaz2yz46uAXPnlu5A47Nef7SufV+gzf9O3lz9S9Tio/KEtXMqcUG7JJMjczl27iX5toWPT4Xm/0PbZz0z7mdM87LwKgYPnjzvl5As57eUDpMUGiPZXsSDKu9Raqd1w4d+rUc872l+KdOoFuVtHBpyoFsPpie26xFvQrWjMxhn6P5fSTxjEJUZmJkMcBrLDuSsuB9v8d0tRPp8pnlAokXaFWIvIVL3Ddd3/Lv8EnHLzz1vmDi9lZHt8nkzwKVBt98VZZlqtFZ5eWT4eNCy6sHw7/7/YZ22ofC8bt4AgkHtMVMq11e/hvSY+xjo+GDrDx9/5HYqTimKklkS0M8y9bQQfYrc4/554h2wP0T3wy5KChy3m/+V/a+eI6k/eL1jndQEML7MZftaM/HX14M+Q+bTvtP+CXWda8v/gIY2Z+89i+nXwyt8DJb4IGaCfVqoEGqmrassz6q2tQq663pALhxVrDMtCUBABWUDggfg8AAPA3AJ0BKm4AWAA+aSqPRiQioSE4W3wAgA0JbA64LIzHgCCZUD+c/iT1gVLeo/lV7KlR/u/4448ornax/A+7n4M+o79J/7v3BP0p/Wb1lfVD5hv5X/fv1294j/ZftH7qf8H6gH91/1/rWf7X2FPQA/WT02P3C+C7+0/8P9x/gS/av/89YBwgHlC8K/wHgr4VvWvttyo+n/9L6G/zD8LY0GSDxD/xPUC9Xf5zwzdnjsH+H9Av2k+q/8H++ciP2D/3HuAfqh/yvKq8H30P2Bvy9+wnuw/1f/z8tH0h/5f9P8A/89/s3/W7GH7gezF+2ztsLdUc+dmyJrme6wwpFR4z9pxzWfindjsh+Mj1Tb2LBnfwGnF/h39tniK1bsI4byHOZ1mf+6ddkFdxJ5+wYtSynfqKdX5Wuk2bY2Ioe9Wk9CcR8PDKPxH29VSVSjamoxJ7saaGOvV9ahK4Y+QlAPu/0idY6vuTkUJK4c2tmQcKT5FLHW4iWGoawEFmehvuOAEAOOGFSZWdOL2l5enHROJFEbL0/Fh1UlQ6S14TbYfnrdjjUrrtc+V/qR8QnQv+qCsX95luMq2NKjGzPQX1KzJxd6ScdPLCeFdOAAD+/nyUDj/7c0gnzoqAOzvkv3PNTr91/6yInI+n5lmUHsZtb6B2WlNt6t3B+ztJfQvU//uivQFI7t5F7B2XEAcviWUBpqKBHKg8oql/htOr9gOc0g9bwvZuKORAst7PPeYKzdvD6XbF4SClPXYkCx60wijQPzVv6XL8KcQeXEsCcRW+uOr7NI1gZtCDhwR91/wWIKpVzWsELu/CIYvdRAw6ViQxXqFRrz89ZqkePMowaEM/yw4PFHirm4jb8A5uOOrJW9wHnq9wJAXuZJ6/tgH9xd4MBlUnbvySn3d419B9+3piJqSqnWAve4aHisPobyVnw8hqQRjNNX9tWumH22GiqjCnxEDTv+VD/ZbRAsdT4rEioZuYp+JpV35vvHeSsk0sxig+7fH+nkoP6zuI/1tJZN+xQv1ZOfUxblwEKe+Rlg+AdkiyJQIRwFX6dJM0T9vt5aYyPo3aisNK52+uWzinVy5j6x6C3HzljqvhMFhJr+0VmBJ7kd1TXiuhunloPD/fXfvH/cv/8+Aw5SQLQHNNAb46On9RC6jds5SdZmJdl6rkyWQy91cy+30jfhmTzUA+jWf3A1iLR9hqBh7PGktIbwn10VFbGPrd1jBLFn4WqJXvhAL9LUMBIL29xnVoPo+zSkdwPq2iTXOIm7hczrNzPd6OLDCuDN1jcf6NphKQazD++FRy1/oxXNCT/WrkpfCltR6JIidse898JxH/NzMiBUbCU2qv12AUCDqMo1TnJHy9qnFrnt+er5ZrxFTAA/y9Tz56kvNOx0BFS5IY62rf/AKEPJzGIHt7iD0TKYPbV6Szm3JSWJ1EmHiIhJ3MdJ5FuzdVMOXQ58ml8uY1qJ14eYuWCGGCdgundjah754zz+8GFE7f0J83pRXyKJzhX64TqsDrnr7X/o0Wot3WL27aGlm0DEe27kMHLuMEIEzfKskZtq4fJokrOtNs5gCwY6aogUldmszgYJuHvaTZMVy0a8XCFCAI+GwzJi25yoEZ84z5t1xtpyYref2EZBR4PZOBDnX2+vWi0ia3NzbhLplVW9CKI5DWOA9bGytLJ9xGEkJ0P9t/uIFTsYrML6jGa/55d6i48LPfWfc3LLQsJ8daLUw8r7oEf2ffT7Ll1E0OOZqKZU+BjDeDTrJzvwluBLTkomJhISv5BEo9/mByYuaZycp66El2pGtFTTmDxE94hlRtZ0PcgJ5iMbViqhJjNtTis712yMM9YcKDnrqtZltILsPrgdnphx9P5IejinFl7cO+Ogq4mWCjRAQOQxPgg5i6Ph8+zjuB8TfQmwCsiTfYAUhzJt1ZEpP8w8c/zfYEQyvfpL5qyO9g1duQmu4ikGBDZfNSP7HDGbqysJWC8EFbwF/IBPBmlXhUzeDjjHD4EpTio16OYJ8a46g69dFoP6KTLXFXFoeRBHHJVamyg+Du8QzuG3QUM7yBzK3Ea3Nu3v2CSrhS1+Fdva9BvStAi8L9eV+NFf7HuHo6cfCKCxYtz3sUousB7wyU4BCOL2NL0NVFOqjE+eElh8GJaxjiDbZiefWrnfCgkG7k75VATegeOp5bujn5YheSaKzHuI7L0H9Lo2KcHT+27eJt7Y6nReq70cMJrd25NiEijN2pi3y5HHxIXuTYxfft2OVQEVE0ovYooQ7+w1MeYnwvsf9hO3gMlh9U1J92CDCfMmshZbZ9jio/rtuljLF14H3G29RtMMvDa+Ia47p7qxRHUiMJJQdXkVb5Sou8iP/FK/a6XQZmoKbvL44jddxtFfC8t+HJG/5JsBMXVy6UzxzG3dVtlGXeBAMX/5q6YwfjafNVZrYF5rQcyCpuA2L/ksxYGKaMYSqhN3t/9emybyhUaIQnlRbLkX0vXNVldPl16jDYPh/9OrIGsKfU/tqkF7rD0Drelqk6OUy4vi3UUwYGopoG4+u/kWbJwm1p5VDp62wicLoZFpP6Nyn7+ekwPh4CPaSrzpBTxMf1aGriynV/W5dbeBq3CVedkPfyuny4z2Fq4wJBbQ1RTxh99/ET2Ex8Mrl66AVBurLbax6Ii75ltDdo3BZ8XlZkR8fNJFqtjqHEZtYWzVpngpPogEy0HQ8O5P86cwwQrfsG5N8k8W3NO28ZHf/A1DwKKIUo2rQWu64dP5f/rg+9hySJaRIUKa6DAG1vxCaq+bncsBuPiaT/zyVHj+RGW/HLzCIIQiqgyl5YzMGNFdAIm01F7NOTkIyl7bYHgNXHzLvoWMD92GWGl49cSd9mzrReBLxqRX2Tuz0uIwyeucx9Qx1lud4Lkj6Plew+bdavm8zWP0aCw452PzSStFeRw1WvafmX2L8BcAugUcoFkrjTHfdqOWOSi4sS3vHjYPxRdILWwoH0EQy52JLD537ZFrB9dQ7RdUEU2FozjVSFX7cn2b/S+2lf+DAyM1+qz5bz9Zeu1NDe3/KNwKdYXQiQXcD8ijNhILu/p5QAY5CUZOllSBAgoGDFxc2FLkXCZqOurjXZpG4O4kog4AOqJgJ39JkiZldYuxv4OHPnr9/yxQsfcBeAbGFu1ImQAc+aDBk2n//OiPvMJVR3ZWXCdbin91wN8L+Sgxet6tG4iPpxmzZDr6gTDM02760oJmLPOCbmlmMzQ9MG/5ZhywvwnSgTaFJ2R0MmVyL7c61KhEyxcfi3/L2uaUN949zV/W7K4yB9Vph3NRxXR6ZhMrHG7dkDoIS7AOkWNPwZU6Z6MSLOpBOdDWu9OPfyxpBe+zXQl1hKtbfXe4GyEfHXyb7QCoflDCwUaIlXZq3w9oM/WQPyx++Fw9G3LuTHOO6HQvRJIGYIdXVe2J3x1EFuid7agMqty3Yy+/peeMAcDpE14f61E2mLF1pjb7rj/xAMw3ugNa0xfv3WWzKA5ajk2kUITv52mr2GxQDaRbYUuG02iyAdjwp6wi13zqD2KkhCmRSeJPQFSOPuKyAEaXxpfMzsi6qj+02GG29e9PMu4aRXceEuWx35TRxUE0HBEEZ9cDPkbqp+EVx6H+dFa22X+F2tzby4he6UkwGLqInXWiyK3sXPrSrXRwxcBGhqRoDMgwbkdbPZ6T/mfJ4n3St2uEkkOk1Qcgj7kARIJIkK6eD8glFSBgdIZyQrSsCIcNNh3SGWXorH1LIhTixML0pxWNi+Qdu9tFyrMGx9xFif1nQuc4IV3AF0KiXNQBQSolnqtAE2Vgv64s9gPx5KTlUBQFZx4NFwdQFwCnn+Ek75f2VXsb+j8mlPjGcU8xsRggO1aSkCPSXi4GAASvk0MdGqKkplxeu3wMTB++MuwEHQOIeGuz6vK3qkLNPlWEJKSys/+WvSF/EeDZOJ8Mx0THqe+wxutN+6EINCP+Ok4mDMw7W0iW81RbHB1vTDO906Mtln7FaRX+sY1UAgU+gIoAyXEGg3+eXPfpf75BMoJtCQvyYmZvd3SRyCEiogvnW1pPCiTFJLrIUx4fl4FfOw9Y8iXOdBxP+kSNHnZy0RHaT3qPQQzlPU/k2+jzgZeTiNy5NXKxMiYJ1FCicz98ob1qZ+5jQiwXoDb32aLMpZjWKAYkZ6KW+wKo1+oEL9VB90lS1JTet/emTbb/9x7VaktauIhXcyVCa4LOuSv+hpx1Y+7Bo5rOxwoubHnbVLxnp+a7pnRG88XXBs+Unj+zWpr2oIGMESU+1rtQmUa5oGv7CgsWvW25jksNh4dqZWPZo/XLgWRaDuLDRyI7Z6Kn03DFGb8NqUGeecESy98RWNm5hrXvErDScyV4WCH2bon8SVbOezsMmqVVAixMnGgOXs60cG+pJ8Gdz786eTjNAtLG6EB6ADB3lVwnppoeB0rym53SdA6/1BXrYyswyj8zA9M+PEePguOX7ZCwB3TgKWgg/C3DnXcL489E90hVQI1geKsbSrDeoY8gD+FV+t9cP+hCc3/rWUj7QMAG1TMWTXm61VRjV3dwk6w/c5UG5UKZJ8cdtEODOJj7DB8Mftmdb6YSTOOxc+zOTQFMzus4pOWSKu+y/72ooofv7v6BRJAJ1RFQE8uJyRQz+9Pz4IWyZlMKRM53DuK22QVx3+HTCS7GXZ3KOhStJ0xerp3ieQZp7/sN0WbJUIoIqLwFx2EivD2R6LgvmXZRyhVrABEdKkYVCdMaU+vyl3c3LOxn243MyBm8XqaDzQ/Ioxsk6xeCt2WTADwvY0n6D67n/WGb3/5FC//LTBABf9M/87Qc/GQDhSQfGJxRaLfecTjBcXevbmn/aJy3fJ3R8uozyDLMcLPPKgqUCa+5qkQ3FVCkuKdXe4xDlW96tFI7GSDgHN3AnIqsJqyRZjjwPKw4CCciOalRUGPaIqoMJBqcuPyO3SmlLrtFh7AAS86dTDlG+mDnZ3vXDKufTGzk2qo0bzfDOxyM0GLA7uwSn7/P1spaiQEx/SCHVnAkGb6K3a8aEjJCb9HhTAgh/OHKrbbi+dMWsaooWKbTaMwf7r/RyK/hg5aIU1yR+BoPejwYAEuwcHHtBU2X1URJB/KaweEvQMI937GTW9oFe4s0djwAMxX5KfjIkmtNSNBH8arLpE9VrBvaZmpvVCIoSnqQzEW6ZL+x+B0AFpNrENHxe+GW6cmtZ5NfAQourxbq35iDk+dZIyRsfqs1YCMP9jf9EzSbhdL9XEXc4X93//ML/n/WGHrrzlpN24lYioBYrGbE7eB8YiLdOS9/Z8OgeP//m2AAAAAA==";
 const NL = String.fromCharCode(10);
 const ALLOWED_FILES = new Set([
   "index.html",
@@ -194,7 +193,6 @@ function resolveAsset(pathname) {
       return null;
     }
     if (name === "wrbtv-share.png") return "home-reference.png";
-    if (name === "wrbtv-logo-christmas.webp") return name;
     return ALLOWED_FILES.has(name) && (name.endsWith(".png") || name.endsWith(".jpg")) ? name : null;
   }
 
@@ -204,9 +202,9 @@ function resolveAsset(pathname) {
 function enhanceHtml(html, asset, requestUrl) {
   const isReseller = asset === "revendedor.html";
 
-  // Substitui somente a primeira imagem com alt "Logo oficial WRB-TV" (logo do cabeçalho).
+  // Restaura somente a primeira imagem com alt "Logo oficial WRB-TV" no cabeçalho.
   // As imagens posteriores, incluindo os cards de aplicativos, permanecem intocadas.
-  if (asset === "index.html" && !html.includes("wrbtv-header-logo-christmas-v3")) {
+  if (asset === "index.html" && !html.includes("wrbtv-header-logo-original-v1")) {
     let headerLogoReplaced = false;
     html = html.replace(/<img\b[^>]*>/gi, function (tag) {
       if (headerLogoReplaced) return tag;
@@ -216,15 +214,15 @@ function enhanceHtml(html, asset, requestUrl) {
       let updatedTag = tag.replace(/\s+(?:srcset|data-srcset|data-src|data-lazy-src|width|height)\s*=\s*(["']).*?\1/gi, "");
       updatedTag = updatedTag.replace(/\s+style\s*=\s*(["']).*?\1/gi, "");
       if (/\bsrc\s*=\s*(["']).*?\1/i.test(updatedTag)) {
-        updatedTag = updatedTag.replace(/\bsrc\s*=\s*(["']).*?\1/i, 'src="/assets/wrbtv-logo-christmas.webp?v=20261123-hq110"');
+        updatedTag = updatedTag.replace(/\bsrc\s*=\s*(["']).*?\1/i, 'src="/assets/wrbtv-logo-official.png?v=20261229-original-v1"');
       } else {
-        updatedTag = updatedTag.replace(/<img\b/i, '<img src="/assets/wrbtv-logo-christmas.webp?v=20261123"');
+        updatedTag = updatedTag.replace(/<img\b/i, '<img src="/assets/wrbtv-logo-official.png?v=20261229-original-v1"');
       }
-      updatedTag = updatedTag.replace(/\/?>$/, (closing) => ' style="height:88px!important;width:auto!important;max-width:110px!important;object-fit:contain!important;display:block!important;"' + closing);
+      updatedTag = updatedTag.replace(/\/?>$/, (closing) => ' style="height:112px!important;width:auto!important;max-width:140px!important;object-fit:contain!important;display:block!important;"' + closing);
       return updatedTag;
     });
     if (headerLogoReplaced) {
-      html = html.replace(/<img\b/i, '<!-- wrbtv-header-logo-christmas-v3 -->\n<img');
+      html = html.replace(/<img\b/i, '<!-- wrbtv-header-logo-original-v1 -->\n<img');
     }
   }
   const canonical = isReseller
@@ -350,53 +348,6 @@ function enhanceHtml(html, asset, requestUrl) {
       html = html.slice(0, testServerBodyClose) + testServerScriptBlock + NL + html.slice(testServerBodyClose);
     }
   }
-  if (asset === "index.html" && !html.includes("wrbtv-desktop-christmas-logo-overlay-v1")) {
-    const desktopChristmasOverlay = [
-      '<script id="wrbtv-desktop-christmas-logo-overlay-v1">',
-      '(function(){',
-      '  function placeChristmasLogo(){',
-      '    var hero = document.querySelector(".hero");',
-      '    var heroImage = hero && hero.querySelector(".hero-img");',
-      '    if (!hero || !heroImage || window.matchMedia("(max-width: 1020px)").matches) return;',
-      '    var imageRect = heroImage.getBoundingClientRect();',
-      '    var heroRect = hero.getBoundingClientRect();',
-      '    if (imageRect.width < 10 || imageRect.height < 10) return;',
-      '    hero.style.position = "relative";',
-      '    var overlay = hero.querySelector(".wrbtv-desktop-christmas-logo-overlay");',
-      '    if (!overlay) {',
-      '      overlay = document.createElement("div");',
-      '      overlay.className = "wrbtv-desktop-christmas-logo-overlay";',
-      '      overlay.setAttribute("aria-hidden", "true");',
-      '      overlay.style.cssText = "position:absolute;pointer-events:none;z-index:9999;overflow:hidden;";',
-      '      var mask = document.createElement("div");',
-      '      mask.style.cssText = "position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse at 50% 48%,rgba(1,7,18,.99) 0%,rgba(1,7,18,.98) 64%,rgba(1,7,18,.82) 82%,rgba(1,7,18,0) 100%);";',
-      '      var logo = document.createElement("img");',
-      '      logo.src = "/assets/wrbtv-logo-christmas.webp?v=20261123-desktop-banner-v1";',
-      '      logo.alt = "";',
-      '      logo.draggable = false;',
-      '      logo.style.cssText = "position:absolute;left:4%;top:0;width:92%;height:100%;object-fit:contain;object-position:center;";',
-      '      overlay.appendChild(mask);',
-      '      overlay.appendChild(logo);',
-      '      hero.appendChild(overlay);',
-      '    }',
-      '    overlay.style.left = (imageRect.left - heroRect.left + imageRect.width * 0.042) + "px";',
-      '    overlay.style.top = (imageRect.top - heroRect.top + imageRect.height * 0.004) + "px";',
-      '    overlay.style.width = (imageRect.width * 0.125) + "px";',
-      '    overlay.style.height = (imageRect.height * 0.15) + "px";',
-      '  }',
-      '  function schedulePlacement(){ window.requestAnimationFrame(placeChristmasLogo); }',
-      '  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", schedulePlacement, {once:true});',
-      '  else schedulePlacement();',
-      '  window.addEventListener("load", schedulePlacement, {once:true});',
-      '  window.addEventListener("resize", schedulePlacement, {passive:true});',
-      '})();',
-      '</script>'
-    ].join(NL);
-    const overlayBodyClose = html.toLowerCase().lastIndexOf("</body>");
-    if (overlayBodyClose >= 0) {
-      html = html.slice(0, overlayBodyClose) + desktopChristmasOverlay + NL + html.slice(overlayBodyClose);
-    }
-  }
   return html;
 }
 
@@ -435,20 +386,6 @@ export default {
     }
 
     try {
-      if (asset === "wrbtv-logo-christmas.webp") {
-        const binaryLogo = atob(WRBTV_CHRISTMAS_LOGO_WEBP_B64);
-        const logoBytes = Uint8Array.from(binaryLogo, (character) => character.charCodeAt(0));
-        return new Response(request.method === "HEAD" ? null : logoBytes, {
-          status: 200,
-          headers: {
-            "Content-Type": "image/webp",
-            "X-Content-Type-Options": "nosniff",
-            "Referrer-Policy": "strict-origin-when-cross-origin",
-            "Cache-Control": "public, max-age=31536000, immutable"
-          }
-        });
-      }
-
       const isSocialPreview = asset === "wrbtv-social-preview.jpg" || asset === "wrbtv-og-preview-v3.jpg";
       const upstreamAsset = isSocialPreview ? "home-reference.png" : asset;
       const upstreamUrl = RELEASE_BASE + encodeURIComponent(upstreamAsset);
