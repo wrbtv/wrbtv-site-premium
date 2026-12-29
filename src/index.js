@@ -215,11 +215,11 @@ function enhanceHtml(html, asset, requestUrl) {
       let updatedTag = tag.replace(/\s+(?:srcset|data-srcset|data-src|data-lazy-src|width|height)\s*=\s*(["']).*?\1/gi, "");
       updatedTag = updatedTag.replace(/\s+style\s*=\s*(["']).*?\1/gi, "");
       if (/\bsrc\s*=\s*(["']).*?\1/i.test(updatedTag)) {
-        updatedTag = updatedTag.replace(/\bsrc\s*=\s*(["']).*?\1/i, 'src="/assets/wrbtv-logo-original.webp?v=20261229-owner-original-v2"');
+        updatedTag = updatedTag.replace(/\bsrc\s*=\s*(["']).*?\1/i, 'src="/assets/wrbtv-logo-original.webp?v=20261229-owner-original-v3"');
       } else {
-        updatedTag = updatedTag.replace(/<img\b/i, '<img src="/assets/wrbtv-logo-original.webp?v=20261229-owner-original-v2"');
+        updatedTag = updatedTag.replace(/<img\b/i, '<img src="/assets/wrbtv-logo-original.webp?v=20261229-owner-original-v3"');
       }
-      updatedTag = updatedTag.replace(/\/?>$/, (closing) => ' style="height:112px!important;width:112px!important;max-width:112px!important;object-fit:contain!important;object-position:center!important;display:block!important;"' + closing);
+      updatedTag = updatedTag.replace(/\/?>$/, (closing) => ' style="height:140px!important;width:140px!important;max-width:140px!important;object-fit:contain!important;object-position:center!important;display:block!important;"' + closing);
       return updatedTag;
     });
     if (headerLogoReplaced) {
@@ -391,7 +391,7 @@ export default {
       const isSocialPreview = asset === "wrbtv-social-preview.jpg" || asset === "wrbtv-og-preview-v3.jpg";
       const upstreamAsset = isSocialPreview ? "home-reference.png" : asset;
       const upstreamUrl = asset === "wrbtv-logo-original.webp"
-        ? "https://raw.githubusercontent.com/wrbtv/wrbtv-site-premium/main/assets/wrbtv-logo-original.webp"
+        ? "https://raw.githubusercontent.com/wrbtv/wrbtv-site-premium/main/assets/wrbtv-logo-original.webp?v=20261229-owner-original-v3"
         : RELEASE_BASE + encodeURIComponent(upstreamAsset);
       const upstream = await fetch(upstreamUrl, {
         method: request.method,
