@@ -193,6 +193,7 @@ function resolveAsset(pathname) {
       return null;
     }
     if (name === "wrbtv-share.png") return "home-reference.png";
+    if (name === "wrbtv-logo-original.webp") return name;
     return ALLOWED_FILES.has(name) && (name.endsWith(".png") || name.endsWith(".jpg")) ? name : null;
   }
 
@@ -214,11 +215,11 @@ function enhanceHtml(html, asset, requestUrl) {
       let updatedTag = tag.replace(/\s+(?:srcset|data-srcset|data-src|data-lazy-src|width|height)\s*=\s*(["']).*?\1/gi, "");
       updatedTag = updatedTag.replace(/\s+style\s*=\s*(["']).*?\1/gi, "");
       if (/\bsrc\s*=\s*(["']).*?\1/i.test(updatedTag)) {
-        updatedTag = updatedTag.replace(/\bsrc\s*=\s*(["']).*?\1/i, 'src="/assets/wrbtv-logo-official.png?v=20261229-original-v1"');
+        updatedTag = updatedTag.replace(/\bsrc\s*=\s*(["']).*?\1/i, 'src="/assets/wrbtv-logo-original.webp?v=20261229-owner-original-v2"');
       } else {
-        updatedTag = updatedTag.replace(/<img\b/i, '<img src="/assets/wrbtv-logo-official.png?v=20261229-original-v1"');
+        updatedTag = updatedTag.replace(/<img\b/i, '<img src="/assets/wrbtv-logo-original.webp?v=20261229-owner-original-v2"');
       }
-      updatedTag = updatedTag.replace(/\/?>$/, (closing) => ' style="height:112px!important;width:auto!important;max-width:140px!important;object-fit:contain!important;display:block!important;"' + closing);
+      updatedTag = updatedTag.replace(/\/?>$/, (closing) => ' style="height:112px!important;width:112px!important;max-width:112px!important;object-fit:contain!important;object-position:center!important;display:block!important;"' + closing);
       return updatedTag;
     });
     if (headerLogoReplaced) {
@@ -355,6 +356,7 @@ function contentType(name) {
   if (name.endsWith(".html")) return "text/html; charset=utf-8";
   if (name.endsWith(".png")) return "image/png";
   if (name.endsWith(".jpg") || name.endsWith(".jpeg")) return "image/jpeg";
+  if (name.endsWith(".webp")) return "image/webp";
   return "application/octet-stream";
 }
 
@@ -388,7 +390,9 @@ export default {
     try {
       const isSocialPreview = asset === "wrbtv-social-preview.jpg" || asset === "wrbtv-og-preview-v3.jpg";
       const upstreamAsset = isSocialPreview ? "home-reference.png" : asset;
-      const upstreamUrl = RELEASE_BASE + encodeURIComponent(upstreamAsset);
+      const upstreamUrl = asset === "wrbtv-logo-original.webp"
+        ? "https://raw.githubusercontent.com/wrbtv/wrbtv-site-premium/main/assets/wrbtv-logo-original.webp"
+        : RELEASE_BASE + encodeURIComponent(upstreamAsset);
       const upstream = await fetch(upstreamUrl, {
         method: request.method,
         redirect: "follow",
